@@ -465,7 +465,7 @@ img { display: block; max-width: 100%; }
 .product-image-wrap {
   position: relative;
   overflow: hidden;
-  aspect-ratio: 1.58;
+  aspect-ratio: 1.28;
   background: var(--black-soft);
   clip-path: polygon(21px 0, 100% 0, 100% 100%, 0 100%, 0 21px);
 }
