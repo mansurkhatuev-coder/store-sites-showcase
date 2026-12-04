@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b0808">
+    <meta name="description" content="Меню sushi_si в Мескер-Юрте: суши и роллы, бургеры, пицца, шаурма.">
+    <title>sushi_si — меню в Мескер-Юрте</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&family=Roboto+Condensed:wght@600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css?v=delivery-rules">
+    <script src="menu-data.js?v=delivery-rules" defer></script>
+    <script src="app.js?v=delivery-rules" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#menu" data-cart-background>Перейти к меню</a>
+
+    <header class="site-header" data-cart-background>
+      <a class="brand" href="#top" aria-label="На главную">
+        <span class="brand-name" data-brand-name>sushi_si</span>
+      </a>
+      <nav class="main-nav" aria-label="Основные категории меню" data-category-nav></nav>
+      <button class="header-cart ticket" type="button" data-open-cart aria-label="Открыть корзину">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 1.9-1.5L22 8H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+        <span class="header-cart-label">Корзина</span>
+        <span class="cart-count" data-cart-count>0</span>
+      </button>
+    </header>
+
+    <main id="top" data-cart-background>
+      <section class="hero" aria-labelledby="hero-title">
+        <img class="hero-image" data-hero-image alt="" fetchpriority="high" hidden>
+        <div class="hero-copy">
+          <a class="hero-location" href="#contacts" aria-label="Адрес и контакты в Мескер-Юрте">Мескер-Юрт</a>
+          <h1 id="hero-title">Вкус, к которому <span>возвращаешься</span></h1>
+          <p class="hero-description">Суши, бургеры, пицца, шаурма и закуски — в одном заказе.</p>
+          <a class="ticket ticket-split hero-cta" href="#menu">
+            <span>Открыть меню</span>
+            <span class="ticket-mark" aria-hidden="true"><span class="ui-arrow"></span></span>
+          </a>
+        </div>
+      </section>
+
+      <section class="menu-section" id="menu" aria-labelledby="menu-title" tabindex="-1">
+        <div class="menu-heading">
+          <div>
+            <h2 id="menu-title">Выбирай по вкусу</h2>
+            <p class="menu-intro" data-demo-notice hidden>Цены и составы по меню ресторана</p>
+          </div>
+          <label class="search-box" data-search-box hidden>
+            <span class="visually-hidden">Найти блюдо</span>
+            <input type="search" placeholder="Поиск по меню" autocomplete="off" data-search>
+            <span class="search-glyph" aria-hidden="true"></span>
+          </label>
+        </div>
+
+        <div class="menu-tools" data-menu-tools hidden>
+          <div class="category-tiles" role="group" aria-label="Основные категории" data-category-tiles></div>
+          <div class="category-list" role="group" aria-label="Всё меню и другие категории" data-category-list></div>
+        </div>
+
+        <p class="results-label" aria-live="polite" data-results-label></p>
+        <div class="product-grid" id="dishes" data-product-grid></div>
+        <div class="empty-state" data-empty-state>
+          <span class="empty-state-rule" aria-hidden="true"></span>
+          <div>
+            <h3>Меню скоро появится</h3>
+          </div>
+        </div>
+        <div class="no-results" data-no-results hidden>
+          <h3>Ничего не нашлось.</h3>
+          <p>Попробуйте другое название или категорию.</p>
+        </div>
+      </section>
+
+      <section class="order-section" id="how-to-order" aria-labelledby="order-title">
+        <div class="order-heading">
+          <h2 id="order-title">Как заказать</h2>
+        </div>
+        <ol class="order-steps">
+          <li><span aria-hidden="true">01</span><div><strong>Выбери блюда</strong><small>Добавь их в корзину.</small></div></li>
+          <li><span aria-hidden="true">02</span><div><strong>Проверь корзину</strong><small>Укажи способ получения.</small></div></li>
+          <li><span aria-hidden="true">03</span><div><strong>Отправь заказ</strong><small>Открой готовое сообщение в WhatsApp.</small></div></li>
+        </ol>
+      </section>
+
+      <section class="contact-section" id="contacts" aria-labelledby="contact-title">
+        <div class="contact-heading">
+          <h2 id="contact-title">Контакты</h2>
+          <p class="contact-address" data-contact-address>Адрес заведения появится здесь.</p>
+        </div>
+        <div class="contact-details">
+          <a class="contact-link ticket ticket-split" data-contact-link href="#contacts" aria-disabled="true" tabindex="-1">
+            <span class="contact-link-copy"><small>WhatsApp</small><span data-contact-label>Номер появится здесь</span></span>
+            <span class="ticket-mark" aria-hidden="true"><span class="ui-arrow"></span></span>
+          </a>
+          <a class="instagram-link" data-instagram-link href="#contacts" aria-disabled="true" tabindex="-1" target="_blank" rel="noopener noreferrer">
+            <span class="contact-link-copy"><small>Instagram</small><span data-instagram-label>@instagram</span></span>
+            <span class="ui-arrow" aria-hidden="true"></span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" data-cart-background>
+      <a class="brand footer-brand" href="#top" aria-label="Наверх">
+        <span class="brand-name" data-brand-name>sushi_si</span>
+      </a>
+      <nav class="footer-nav" aria-label="Ссылки внизу страницы">
+        <a href="#menu">Меню</a>
+        <a href="#how-to-order">Как заказать</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a class="back-to-top" href="#top">Наверх <span class="ui-arrow" aria-hidden="true"></span></a>
+    </footer>
+
+    <button class="floating-cart ticket" type="button" data-open-cart data-floating-cart data-cart-background aria-label="Открыть корзину" hidden>
+      <span class="floating-cart-label">Мой заказ</span>
+      <span class="cart-count" data-cart-count>0</span>
+      <span class="cart-total" data-cart-total>0 ₽</span>
+    </button>
+
+    <div class="cart-backdrop" data-cart-backdrop hidden></div>
+    <aside class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" aria-hidden="true" inert>
+      <div class="drawer-header">
+        <h2 id="cart-title">Корзина</h2>
+        <button class="close-cart" type="button" aria-label="Закрыть корзину" data-close-cart>×</button>
+      </div>
+      <div class="cart-content">
+        <div class="cart-items" data-cart-items></div>
+        <div class="cart-empty" data-cart-empty>
+          <h3>Корзина пуста.</h3>
+          <p>Добавь блюдо из меню, и мы соберём заказ.</p>
+          <a class="back-to-menu" href="#menu" data-close-cart>Вернуться к меню <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="fulfillment-picker" data-fulfillment hidden>
+          <span class="fulfillment-caption">КАК ПОЛУЧИТЬ ЗАКАЗ</span>
+          <div class="fulfillment-options" role="group" aria-label="Способ получения заказа">
+            <button type="button" class="fulfillment-option" data-fulfillment-method="pickup" aria-pressed="true">Самовывоз</button>
+            <button type="button" class="fulfillment-option" data-fulfillment-method="delivery" aria-pressed="false">Доставка</button>
+          </div>
+          <div class="delivery-fields" data-delivery-fields hidden>
+            <label class="delivery-field">
+              <span>Ваш номер телефона</span>
+              <span class="delivery-phone-control">
+                <span aria-hidden="true">+7</span>
+                <input type="tel" inputmode="tel" name="delivery-phone" data-delivery-phone autocomplete="tel-national" placeholder="(___) ___-__-__" aria-errormessage="delivery-phone-error" required>
+              </span>
+            </label>
+            <p class="delivery-field-error" data-delivery-phone-error id="delivery-phone-error" hidden>Укажите номер с кодом +7 и 10 цифрами.</p>
+            <fieldset class="delivery-zones">
+              <legend>Выберите населённый пункт</legend>
+              <div class="delivery-zone-options" data-delivery-zones></div>
+            </fieldset>
+            <p class="delivery-pricing-note">По Мескер-Юрту: 150–200 ₽. При заказе от 1 500 ₽ доставка бесплатная.</p>
+            <label class="delivery-field">
+              <span>Адрес доставки</span>
+              <input type="text" data-delivery-address-input autocomplete="street-address" placeholder="Улица, дом, квартира" maxlength="180" required>
+            </label>
+          </div>
+        </div>
+      </div>
+      <div class="drawer-footer">
+        <div class="delivery-summary" data-delivery-summary hidden>
+          <div><span>Блюда</span><span data-drawer-subtotal>0 ₽</span></div>
+          <div><span>Доставка</span><span data-drawer-delivery>0 ₽</span></div>
+        </div>
+        <div class="cart-summary" aria-live="polite" aria-atomic="true"><span>ИТОГО</span><strong data-drawer-total>0 ₽</strong></div>
+        <a class="whatsapp-button ticket ticket-split is-disabled" data-whatsapp-order aria-disabled="true" href="#order" target="_blank" rel="noopener noreferrer">
+          <span>Продолжить в WhatsApp</span>
+          <span class="ticket-mark" aria-hidden="true"><span class="ui-arrow"></span></span>
+        </a>
+        <p class="whatsapp-hint" data-whatsapp-hint>Отправка заказа в демо-меню отключена.</p>
+      </div>
+    </aside>
+    <div class="toast" role="status" aria-live="polite" data-toast></div>
+  </body>
+</html>
