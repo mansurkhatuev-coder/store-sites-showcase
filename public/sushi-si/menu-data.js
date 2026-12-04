@@ -120,11 +120,11 @@ window.MENU_PRODUCTS = [
   menuItem('grill-sauce', 'Гриль соус', 'sauces', 'Фирменный соус.', 50),
   menuItem('flatbread', 'Лепёшка', 'extras', '', 50),
 
-  menuItem('combo-vygodnyi', 'Комбо Выгодный', 'combos', 'Хот-дог, фри, 4 наггетса, соус.', 299, { demoSheet: 'combos', demoPhoto: 1 }),
-  menuItem('combo-big', 'Комбо Биг', 'combos', 'Чикен Мак Фреш, 3 стрипса, фри, соус.', 450, { demoSheet: 'combos', demoPhoto: 2 }),
-  menuItem('combo-classic', 'Комбо Классик', 'combos', 'Гамбургер, 4 наггетса, фри, соус.', 350, { demoSheet: 'combos', demoPhoto: 3 }),
+  menuItem('combo-vygodnyi', 'Комбо Выгодный', 'combos', 'Хот-дог, фри, 4 наггетса, соус.', 390, { demoSheet: 'combos', demoPhoto: 1 }),
+  menuItem('combo-big', 'Комбо Биг', 'combos', 'Чикен Мак Фреш, 3 стрипса, фри, соус.', 480, { demoSheet: 'combos', demoPhoto: 2 }),
+  menuItem('combo-classic', 'Комбо Классик', 'combos', 'Гамбургер, 4 наггетса, фри, соус.', 370, { demoSheet: 'combos', demoPhoto: 3 }),
   menuItem('combo-fiesta', 'Комбо Фиеста', 'combos', 'Чикен ролл, фри, 4 наггетса, соус.', 450, { demoSheet: 'combos', demoPhoto: 4 }),
-  menuItem('combo-light', 'Комбо Лайт', 'combos', 'Гамбургер, 4 крылышка, фри, соус.', 400, { demoSheet: 'combos', demoPhoto: 5 }),
+  menuItem('combo-light', 'Комбо Лайт', 'combos', 'Гамбургер, 4 крылышка, фри, соус.', 480, { demoSheet: 'combos', demoPhoto: 5 }),
   menuItem('combo-mix', 'Комбо Микс', 'combos', '2 креветки, 8 луковых колец, 6 наггетсов, фри, соус.', 650, { demoSheet: 'combos', demoPhoto: 6 }),
 
   ...[
