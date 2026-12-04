@@ -451,7 +451,7 @@ img { display: block; max-width: 100%; }
   color: #ffe4ab;
 }
 .results-label { margin: 22px 0 12px; color: var(--muted); font-size: 13px; }
-.product-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 2.2vw, 28px); }
+.product-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 2.2vw, 28px); align-items: start; }
 .product-card {
   min-width: 0;
   display: flex;
