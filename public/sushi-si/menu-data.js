@@ -106,6 +106,7 @@ window.MENU_PRODUCTS = [
   menuItem('cheese-sticks-6', 'Сырные палочки, 6 шт.', 'snacks', '', 200),
   menuItem('strips-6', 'Стрипсы, 6 шт.', 'snacks', '', 250),
   menuItem('wings-5', 'Крылышки, 5 шт.', 'snacks', '', 250, { demoSheet: 'snacks', demoPhoto: 4 }),
+  menuItem('sweet-sour-wings-5', 'Крылышки в кисло-сладком соусе, 5 шт.', 'snacks', 'Подаются в кисло-сладком соусе.', 300),
   menuItem('wings-9', 'Крылышки, 9 шт.', 'snacks', '', 450),
   menuItem('wings-16', 'Крылышки, 16 шт.', 'snacks', '', 750),
   menuItem('fries', 'Фри', 'snacks', '', 130, { demoSheet: 'snacks', demoPhoto: 5 }),
@@ -160,5 +161,5 @@ window.MENU_PRODUCTS = [
     ['margarita', 'Маргарита'],
     ['tsezar', 'Пицца Цезарь'],
     ['shokoladnaya', 'Шоколадная пицца'],
-  ].map(([id, name]) => menuItem(`pizza-${id}`, name, 'pizza', '', [350, 450])),
+  ].map(([id, name]) => menuItem(`pizza-${id}`, name, 'pizza', '', [400, 450])),
 ];
