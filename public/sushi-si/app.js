@@ -345,6 +345,30 @@ function renderProductPhoto(product) {
   return '';
 }
 
+const CART_CATEGORY_ICONS = {
+  rolls: '<rect x="8" y="12" width="32" height="24" rx="12"/><circle cx="18" cy="24" r="3"/><circle cx="30" cy="24" r="3"/><path d="M24 13v22"/>',
+  burgers: '<path d="M7 19a17 17 0 0 1 34 0H7Z"/><path d="M7 22h34M10 27l4 3 4-3 5 3 5-3 5 3 5-3 3 2M8 34h32"/><path d="M10 38h28"/>',
+  shawarma: '<path d="m10 10 29 5-13 27-9-3L10 10Z"/><path d="m13 16 22 4M16 23l15 3M19 30l9 2"/>',
+  pizza: '<path d="m8 10 34-4-17 36L8 10Z"/><path d="m8 10 17 32"/><circle cx="24" cy="18" r="2.5"/><circle cx="29" cy="29" r="2.5"/><circle cx="18" cy="21" r="2"/>',
+  combos: '<rect x="7" y="15" width="34" height="25" rx="3"/><path d="M7 23h34M22 23v17M31 7v9M35 9v7M39 7v9"/><circle cx="14" cy="31" r="2"/>',
+  hot: '<path d="M8 26h32c-1 9-7 14-16 14S9 35 8 26Z"/><path d="M13 21c-3-4 3-5 0-9M23 21c-3-4 3-5 0-9M33 21c-3-4 3-5 0-9M15 30h18"/>',
+  soups: '<path d="M6 24h36c-1 10-8 16-18 16S7 34 6 24Z"/><path d="M11 19c4-5 22-5 26 0M15 29h18M18 18v6M25 17v7M32 18v6"/>',
+  pasta: '<circle cx="24" cy="25" r="17"/><circle cx="24" cy="25" r="10"/><path d="M17 25c2-7 12-7 14 0-2 7-12 7-14 0ZM11 8l8 9M9 10l8 8M7 12l8 8"/>',
+  snacks: '<path d="m10 20 4 21h20l4-21H10Z"/><path d="m15 19-1-11M22 19V6M29 19l2-12M36 19l4-9M15 29h18"/>',
+  salads: '<path d="M8 34c0-13 8-24 27-27 0 18-8 27-21 27H8Z"/><path d="M10 39c7-11 13-16 23-25M22 28l-1-10M28 22l8 1"/>',
+  sauces: '<path d="M19 7h10v7l5 5v20H14V19l5-5V7Z"/><path d="M18 25h12M18 31h12M20 7v7M28 7v7"/>',
+  extras: '<circle cx="24" cy="24" r="16"/><path d="M24 15v18M15 24h18"/>',
+  drinks: '<path d="M13 12h22l-3 29H16l-3-29Z"/><path d="m20 12 3-6h10M17 22h15M23 22l2 19"/>',
+  default: '<circle cx="24" cy="24" r="16"/><path d="M16 25h16M19 19h.01M29 19h.01M20 31c2 2 6 2 8 0"/>',
+};
+
+function renderCartProductVisual(product) {
+  const photo = renderProductPhoto(product);
+  if (photo) return photo;
+  const category = Object.hasOwn(CART_CATEGORY_ICONS, product.category) ? product.category : 'default';
+  return `<span class="cart-icon-fallback cart-icon-fallback--${category}" aria-hidden="true"><svg viewBox="0 0 48 48">${CART_CATEGORY_ICONS[category]}</svg></span>`;
+}
+
 function renderProduct(product) {
   const safeId = escapeHTML(product.id);
   const safeName = escapeHTML(product.name);
@@ -453,7 +477,7 @@ function renderCart() {
   nodes.cartItems.innerHTML = entries.map(([id, quantity]) => {
     const product = productById.get(id);
     const safeId = escapeHTML(id);
-    const image = renderProductPhoto(product);
+    const image = renderCartProductVisual(product);
     return `
       <article class="cart-line">
         <div class="cart-line-image" aria-hidden="true">${image}</div>

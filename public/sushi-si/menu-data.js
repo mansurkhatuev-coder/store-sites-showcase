@@ -6,7 +6,7 @@ window.RESTAURANT_SITE = {
   contactLabel: '+7 (966) 728-90-49',
   instagramHandle: '@sushi_si_',
   instagramUrl: 'https://www.instagram.com/sushi_si_/',
-  demoMode: true,
+  demoMode: false,
   heroImage: 'assets/street-hero.jpg',
   deliveryZones: [
     { id: 'mesker-yurt', name: 'Мескер-Юрт', feeMin: 150, feeMax: 200, freeFrom: 1500 },
