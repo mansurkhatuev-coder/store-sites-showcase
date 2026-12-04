@@ -497,6 +497,97 @@ img { display: block; max-width: 100%; }
 .demo-photo--2, .demo-photo--5 { --photo-x: 50%; }
 .demo-photo--3, .demo-photo--6 { --photo-x: 100%; }
 .demo-photo--4, .demo-photo--5, .demo-photo--6 { --photo-y: 100%; }
+.product-placeholder {
+  --placeholder-accent: var(--yellow);
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  isolation: isolate;
+  color: var(--paper);
+  background:
+    radial-gradient(ellipse at 50% 42%, #5b1c255c, transparent 58%),
+    repeating-linear-gradient(135deg, #ffffff08 0 1px, transparent 1px 22px),
+    #130d0e;
+  transition: filter var(--motion-short);
+}
+.product-placeholder::before {
+  position: absolute;
+  top: 42%;
+  left: 50%;
+  width: min(43%, 246px);
+  aspect-ratio: 1;
+  border: 1px solid color-mix(in srgb, var(--placeholder-accent) 55%, transparent);
+  border-radius: 50%;
+  box-shadow: 0 0 0 10px #ffc7590d, inset 0 0 0 13px #f7efe508, 0 0 36px #d4072326;
+  content: '';
+  transform: translate(-50%, -50%);
+}
+.product-placeholder::after {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  width: 23px;
+  height: 23px;
+  border-top: 2px solid var(--placeholder-accent);
+  border-right: 2px solid var(--placeholder-accent);
+  content: '';
+  opacity: .8;
+}
+.product-placeholder--burgers, .product-placeholder--pizza, .product-placeholder--sauces {
+  --placeholder-accent: var(--red-light);
+}
+.product-placeholder--shawarma, .product-placeholder--hot, .product-placeholder--soups, .product-placeholder--snacks {
+  --placeholder-accent: #ffd2ad;
+}
+.product-placeholder--combos, .product-placeholder--pasta, .product-placeholder--salads {
+  --placeholder-accent: #90d9ac;
+}
+.product-placeholder-symbol {
+  position: absolute;
+  top: 42%;
+  left: 50%;
+  z-index: 1;
+  width: clamp(58px, 18%, 88px);
+  height: clamp(58px, 18%, 88px);
+  color: var(--placeholder-accent);
+  transform: translate(-50%, -50%);
+}
+.product-placeholder-symbol svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.35;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.product-placeholder-copy {
+  position: absolute;
+  right: clamp(14px, 5%, 24px);
+  bottom: clamp(14px, 5%, 24px);
+  left: clamp(14px, 5%, 24px);
+  z-index: 2;
+  display: grid;
+  gap: 4px;
+  padding-top: 9px;
+  border-top: 1px solid color-mix(in srgb, var(--placeholder-accent) 48%, transparent);
+}
+.product-placeholder-category {
+  color: var(--placeholder-accent);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .14em;
+}
+.product-placeholder-title {
+  color: var(--paper);
+  font: 900 clamp(20px, 2.4vw, 27px)/1 var(--font-display);
+  text-transform: uppercase;
+}
+.product-placeholder-caption { color: #c1aea3; font-size: 11px; }
+.product-card:hover .product-placeholder { filter: brightness(1.14); }
 .product-tag {
   position: absolute;
   top: 11px;

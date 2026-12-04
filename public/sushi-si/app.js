@@ -334,13 +334,25 @@ function getVisibleProducts() {
   });
 }
 
-function renderProductPhoto(product) {
+function renderProductPhoto(product, { placeholder = false } = {}) {
   if (product.image) {
     return `<img class="product-image" src="${escapeHTML(product.image)}" alt="" loading="lazy" decoding="async">`;
   }
   if (Number.isInteger(product.demoPhoto) && product.demoPhoto >= 1 && product.demoPhoto <= 6) {
     const sheet = ['street', 'hot', 'snacks', 'combos'].includes(product.demoSheet) ? ` demo-photo--${product.demoSheet}` : '';
     return `<span class="demo-photo demo-photo--${product.demoPhoto}${sheet}" aria-hidden="true"></span>`;
+  }
+  if (placeholder && product.category) {
+    const category = Object.hasOwn(CART_CATEGORY_ICONS, product.category) ? product.category : 'default';
+    return `
+      <span class="product-placeholder product-placeholder--${category}" aria-hidden="true">
+        <span class="product-placeholder-symbol"><svg viewBox="0 0 48 48">${CART_CATEGORY_ICONS[category]}</svg></span>
+        <span class="product-placeholder-copy">
+          <span class="product-placeholder-category">${escapeHTML(product.categoryLabel || 'МЕНЮ')}</span>
+          <span class="product-placeholder-title">Фото скоро</span>
+          <span class="product-placeholder-caption">Добавим кадр блюда</span>
+        </span>
+      </span>`;
   }
   return '';
 }
@@ -372,7 +384,7 @@ function renderCartProductVisual(product) {
 function renderProduct(product) {
   const safeId = escapeHTML(product.id);
   const safeName = escapeHTML(product.name);
-  const image = renderProductPhoto(product);
+  const image = renderProductPhoto(product, { placeholder: true });
   const quantity = cart.get(product.id) || 0;
   const priceOptions = product.priceOptions?.length
     ? `<span class="price-variants-hint">Выберите цену</span><div class="price-options" role="group" aria-label="Выберите цену для ${safeName}">${product.priceOptions.map((price) => `
