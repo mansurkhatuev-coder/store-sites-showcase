@@ -69,7 +69,7 @@ window.MENU_PRODUCTS = [
   menuItem('udon-shrimp', 'Удон с креветкой', 'pasta', '', 400, { demoSheet: 'hot', demoPhoto: 4 }),
   menuItem('udon-chicken', 'Удон с курицей', 'pasta', '', 380),
   menuItem('thai-meat', 'Тайское мясо', 'hot', '', 400, { image: 'assets/thai-meat.jpg' }),
-  menuItem('steak', 'Стейк', 'hot', '', [900, 1000], { demoSheet: 'hot', demoPhoto: 6 }),
+  menuItem('steak', 'Стейк', 'hot', '', [900, 1000], { image: 'assets/steak-bone-in.jpg' }),
   menuItem('hot-dog-roll', 'Хот-дог ролл', 'rolls', 'Нори, сыр, огурец, лосось, икра, грецкий орех.', 400, { image: 'assets/sushi-hot-dog-roll.jpg' }),
   menuItem('burger-sushi', 'Бургер суши', 'rolls', 'Нори, огурец, сыр, икра, сыр чеддер, лосось.', 400, { image: 'assets/burger-sushi.jpg' }),
   menuItem('beshennyi-losos', 'Бешеный лосось', 'rolls', 'Нори, сыр, огурец, лосось, фирменный соус, унаги.', 350, { image: 'assets/beshennyi-losos.jpg' }),
