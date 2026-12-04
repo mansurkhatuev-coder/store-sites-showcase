@@ -27,12 +27,13 @@ window.MENU_CATEGORIES = [
   { id: 'salads', label: 'Салаты' },
   { id: 'sauces', label: 'Соусы' },
   { id: 'extras', label: 'Дополнительно' },
+  { id: 'drinks', label: 'Напитки' },
 ];
 
 const categoryNames = {
   rolls: 'РОЛЛЫ', burgers: 'БУРГЕРЫ', shawarma: 'ШАУРМА', pizza: 'ПИЦЦА',
   combos: 'КОМБО', hot: 'ГОРЯЧЕЕ', soups: 'СУПЫ', pasta: 'ПАСТА И ЛАПША', snacks: 'ЗАКУСКИ',
-  salads: 'САЛАТЫ', sauces: 'СОУСЫ', extras: 'ДОПОЛНИТЕЛЬНО',
+  salads: 'САЛАТЫ', sauces: 'СОУСЫ', extras: 'ДОПОЛНИТЕЛЬНО', drinks: 'НАПИТКИ',
 };
 
 // A demoPhoto is a temporary generated image for the design preview.
@@ -58,6 +59,8 @@ window.MENU_PRODUCTS = [
   menuItem('tempura-assorti', 'Темпура ассорти', 'rolls', 'Нори, сыр, огурец, шапочки из лосося и краба.', 350),
   menuItem('tempura-spaysi', 'Темпура спайси', 'rolls', 'Нори, сыр, огурец, лосось, спайси-шапочка.', 350),
   menuItem('vulkan-asama', 'Вулкан Асама', 'rolls', 'Нори, сыр, огурец, угорь, шапочка из лосося, фирменный соус, кунжут.', 400),
+  menuItem('dragon-claw', 'Коготь дракона', 'rolls', 'Нори, сливочный сыр, сыр моцарелла, лосось, унаги, кисло-сладкий соус.', 500),
+  menuItem('tempura-furai', 'Темпура Фурай', 'rolls', 'Нори, сыр, огурец, креветки, фирменный соус, унаги, чёрная икра.', 350),
   menuItem('krevetki-s-risom', 'Креветки с рисом', 'hot', '6 шт.', 450),
   menuItem('tom-yam', 'Том ям', 'soups', '', 450, { demoSheet: 'hot', demoPhoto: 1 }),
   menuItem('tom-yam-galushki', 'Том ям галушки', 'soups', '', 400),
@@ -97,6 +100,7 @@ window.MENU_PRODUCTS = [
   menuItem('kurinyi-popkorn', 'Куриный попкорн с фри', 'snacks', 'В кисло-сладком соусе.', 250, { demoSheet: 'snacks', demoPhoto: 2 }),
   menuItem('cheeseburger', 'Чизбургер', 'burgers', '', 150),
   menuItem('burger', 'Бургер', 'burgers', '', 130),
+  menuItem('maxi-burger', 'Макси бургер', 'burgers', '', 300),
   menuItem('chicken-mac-fresh', 'Чикен Мак Фреш', 'burgers', '', 180),
   menuItem('nuggets-6', 'Наггетсы, 6 шт.', 'snacks', '', 160, { demoSheet: 'snacks', demoPhoto: 3 }),
   menuItem('cheese-sticks-6', 'Сырные палочки, 6 шт.', 'snacks', '', 200),
@@ -119,6 +123,24 @@ window.MENU_PRODUCTS = [
   menuItem('garlic-white-sauce', 'Чесночный белый соус', 'sauces', 'Фирменный соус.', 50),
   menuItem('grill-sauce', 'Гриль соус', 'sauces', 'Фирменный соус.', 50),
   menuItem('flatbread', 'Лепёшка', 'extras', '', 50),
+  menuItem('urbech', 'Урбеч', 'extras', '', 300),
+
+  menuItem('cola-2l', 'Кола, 2 л', 'drinks', '', 200),
+  menuItem('pepsi-2l', 'Пепси, 2 л', 'drinks', '', 200),
+  menuItem('cola-1l', 'Кола, 1 л', 'drinks', '', 150),
+  menuItem('pepsi-1l', 'Пепси, 1 л', 'drinks', '', 150),
+  menuItem('pepsi-can', 'Пепси, ж/б', 'drinks', '', 80),
+  menuItem('cola-can', 'Кола, ж/б', 'drinks', '', 80),
+  menuItem('mojito-strawberry', 'Мохито клубничный', 'drinks', '', 80),
+  menuItem('mojito-classic', 'Мохито классический', 'drinks', '', 80),
+  menuItem('zelenakumskiy', 'Зеленакумский', 'drinks', '', 60),
+  menuItem('lipton-green', 'Липтон зелёный', 'drinks', '', 150),
+  menuItem('bold-white', 'Болд белый', 'drinks', '', 120),
+  menuItem('juice-original', 'Сок «Оригинальный»', 'drinks', '', 200),
+  menuItem('juice-blue-lagoon', 'Сок «Голубая лагуна»', 'drinks', '', 200),
+  menuItem('juice-berry-mix', 'Сок «Ягодный микс»', 'drinks', '', 200),
+  menuItem('juice-strawberry', 'Сок «Клубничный»', 'drinks', '', 200),
+  menuItem('juice-raspberry', 'Сок «Малиновый»', 'drinks', '', 200),
 
   menuItem('combo-vygodnyi', 'Комбо Выгодный', 'combos', 'Хот-дог, фри, 4 наггетса, соус.', 390, { demoSheet: 'combos', demoPhoto: 1 }),
   menuItem('combo-big', 'Комбо Биг', 'combos', 'Чикен Мак Фреш, 3 стрипса, фри, соус.', 480, { demoSheet: 'combos', demoPhoto: 2 }),
