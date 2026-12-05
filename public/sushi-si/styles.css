@@ -487,13 +487,13 @@ img { display: block; max-width: 100%; }
   width: 100%;
   aspect-ratio: 1;
   transform: translateY(-50%);
-  background: var(--photo-sheet, url('assets/menu-photo-grid.png')) var(--photo-x, 0%) var(--photo-y, 0%) / 300% 200% no-repeat;
+  background: var(--photo-sheet, url('assets/menu-photo-grid.webp')) var(--photo-x, 0%) var(--photo-y, 0%) / 300% 200% no-repeat;
   content: '';
 }
-.demo-photo--street { --photo-sheet: url('assets/menu-photo-grid.png'); }
-.demo-photo--hot { --photo-sheet: url('assets/hot-photo-grid.png'); }
-.demo-photo--snacks { --photo-sheet: url('assets/snacks-photo-grid.png'); }
-.demo-photo--combos { --photo-sheet: url('assets/combo-photo-grid.png'); }
+.demo-photo--street { --photo-sheet: url('assets/menu-photo-grid.webp'); }
+.demo-photo--hot { --photo-sheet: url('assets/hot-photo-grid.webp'); }
+.demo-photo--snacks { --photo-sheet: url('assets/snacks-photo-grid.webp'); }
+.demo-photo--combos { --photo-sheet: url('assets/combo-photo-grid.webp'); }
 .demo-photo--2, .demo-photo--5 { --photo-x: 50%; }
 .demo-photo--3, .demo-photo--6 { --photo-x: 100%; }
 .demo-photo--4, .demo-photo--5, .demo-photo--6 { --photo-y: 100%; }
